@@ -1,0 +1,27 @@
+
+import java.util.Scanner;
+
+public class StudentEligibility {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter student age: ");
+        int age = sc.nextInt();
+
+        System.out.print("Enter entrance exam score: ");
+        int score = sc.nextInt();
+
+        if (age >= 18 && score >= 80) {
+            System.out.println("Eligible for Admission");
+        }
+        else if (age >= 18 && score >= 60) {
+            System.out.println("Provisionally Eligible");
+        }
+        else {
+            System.out.println("Not Eligible");
+        }
+
+        sc.close();
+    }
+}
