@@ -1,0 +1,47 @@
+class Patient {
+    String patientId, name;
+    int age;
+
+    Patient(String id, String name, int age) {
+        this.patientId = id;
+        this.name = name;
+        this.age = age;
+    }
+}
+
+class Doctor {
+    String doctorId, name, specialization;
+
+    Doctor(String id, String name, String specialization) {
+        this.doctorId = id;
+        this.name = name;
+        this.specialization = specialization;
+    }
+}
+
+class Appointment {
+    int token;
+    Patient patient;
+    Doctor doctor;
+
+    Appointment(int token, Patient p, Doctor d) {
+        this.token = token;
+        patient = p;
+        doctor = d;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Patient p = new Patient("P101", "Anu", 65);
+        Doctor d = new Doctor("D101", "Kumar", "General Medicine");
+
+        Appointment a = new Appointment(1, p, d);
+
+        System.out.println("Patient ID: " + p.patientId);
+        System.out.println("Patient Name: " + p.name);
+        System.out.println("Doctor: " + d.name);
+        System.out.println("Token Number: " + a.token);
+    }
+}
